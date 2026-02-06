@@ -46,11 +46,11 @@ AllocAid streamlines the TA application and allocation process by providing:
 
 | Name               | Student Number | Role(s)                                             |
 |--------------------|----------------|-----------------------------------------------------|
+| Abdullah Munir     | 52415676       | Full Stack Developer, Devops Lead
 | Khizar Aamir       | 13688437       | Frontend Developer, Documentation Lead              |
 | Haider Ali         | 15983398       | Frontend Developer, UI/UX                           |
 | Anirudh Anil       | 25396847       | Backend Developer, APIs, Database                   |
 | Charles Bassey     | 68373562       | Backend Developer, Database, Testing                |
-| Abdullah Munir     | 52415676       | Frontend Logic & UI Polish, Debugging               |
 | Zaki Pugh-Fradot   | 65107765       | Backend Developer, Problem-Solving & Coordination   |
 | Raad Sarker        | 68230374       | Frontend UI Design, Planning & Debugging            |
 
@@ -524,6 +524,7 @@ This project is licensed under the [MIT License](https://opensource.org/licenses
 **Version**: 1.0.0  
 
 **Status**: Closed Development
+
 
 
 
